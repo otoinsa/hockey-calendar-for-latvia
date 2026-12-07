@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-06T11:27:11.996Z",
-  "lastUpdated": "2026-12-06T11:27:10.147Z",
+  "generated": "2026-12-07T12:45:32.681Z",
+  "lastUpdated": "2026-12-07T12:45:30.488Z",
   "hasChanges": true,
-  "totalGames": 51,
+  "totalGames": 52,
   "games": [
     {
       "home": "Austria",
@@ -244,6 +244,16 @@
       "awayScore": 1,
       "startTime": "2026-02-17T20:10:00.000Z",
       "endTime": "2026-02-17T22:10:00.000Z"
+    },
+    {
+      "home": "Latvia",
+      "away": "Austria",
+      "venue": "WORLD: Friendly International",
+      "tournament": "WORLD: Friendly International",
+      "homeScore": 3,
+      "awayScore": 4,
+      "startTime": "2026-04-08T16:30:00.000Z",
+      "endTime": "2026-04-08T18:30:00.000Z"
     },
     {
       "home": "Latvia",
