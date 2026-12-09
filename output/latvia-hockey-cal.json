@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T13:58:13.025Z",
-  "lastUpdated": "2026-12-08T13:58:10.886Z",
+  "generated": "2026-12-09T15:58:54.749Z",
+  "lastUpdated": "2026-12-09T15:58:52.929Z",
   "hasChanges": true,
   "totalGames": 52,
   "games": [
@@ -441,8 +441,8 @@
       "away": "Latvia",
       "venue": "EUROPE: European Cup of Nations",
       "tournament": "EUROPE: European Cup of Nations",
-      "startTime": "2026-12-11T16:00:00.000Z",
-      "endTime": "2026-12-11T18:00:00.000Z"
+      "startTime": "2026-12-11T18:00:00.000Z",
+      "endTime": "2026-12-11T20:00:00.000Z"
     },
     {
       "home": "Slovakia",
