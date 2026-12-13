@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T17:46:14.329Z",
-  "lastUpdated": "2026-12-12T17:46:11.974Z",
+  "generated": "2026-12-13T17:03:51.064Z",
+  "lastUpdated": "2026-12-13T17:03:49.149Z",
   "hasChanges": true,
   "totalGames": 50,
   "games": [
@@ -99,8 +99,6 @@
       "away": "Sweden",
       "venue": "WORLD: World Championship",
       "tournament": "WORLD: World Championship",
-      "homeScore": 0,
-      "awayScore": 6,
       "startTime": "2025-05-14T18:20:00.000Z",
       "endTime": "2025-05-14T20:20:00.000Z"
     },
