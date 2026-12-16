@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-15T22:42:10.361Z",
-  "lastUpdated": "2026-12-15T22:42:08.639Z",
+  "generated": "2026-12-16T13:58:56.150Z",
+  "lastUpdated": "2026-12-16T13:58:54.057Z",
   "hasChanges": true,
-  "totalGames": 49,
+  "totalGames": 50,
   "games": [
     {
       "home": "Latvia",
@@ -395,6 +395,16 @@
       "awayScore": 2,
       "startTime": "2026-11-05T15:15:00.000Z",
       "endTime": "2026-11-05T17:15:00.000Z"
+    },
+    {
+      "home": "Germany",
+      "away": "Latvia",
+      "venue": "EUROPE: European Cup of Nations",
+      "tournament": "EUROPE: European Cup of Nations",
+      "homeScore": 1,
+      "awayScore": 3,
+      "startTime": "2026-11-07T17:30:00.000Z",
+      "endTime": "2026-11-07T19:30:00.000Z"
     },
     {
       "home": "Latvia",
