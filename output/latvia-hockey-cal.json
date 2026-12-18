@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-17T09:19:20.371Z",
-  "lastUpdated": "2026-12-17T09:19:19.208Z",
+  "generated": "2026-12-18T09:11:54.542Z",
+  "lastUpdated": "2026-12-18T09:11:53.221Z",
   "hasChanges": true,
-  "totalGames": 49,
+  "totalGames": 50,
   "games": [
     {
       "home": "Latvia",
@@ -356,7 +356,7 @@
       "endTime": "2026-05-23T12:20:00.000Z"
     },
     {
-      "home": "Great Britain��FH÷Great Britain",
+      "home": "Great Britain",
       "away": "Latvia",
       "venue": "WORLD: World Championship",
       "tournament": "WORLD: World Championship",
@@ -374,6 +374,17 @@
       "awayScore": 8,
       "startTime": "2026-05-26T10:20:00.000Z",
       "endTime": "2026-05-26T12:20:00.000Z"
+    },
+    {
+      "home": "Norway",
+      "away": "Latvia",
+      "venue": "WORLD: World Championship - Play Offs",
+      "tournament": "WORLD: World Championship - Play Offs",
+      "round": "Quarterfinal",
+      "homeScore": 2,
+      "awayScore": 0,
+      "startTime": "2026-05-28T18:20:00.000Z",
+      "endTime": "2026-05-28T20:20:00.000Z"
     },
     {
       "home": "Latvia",
