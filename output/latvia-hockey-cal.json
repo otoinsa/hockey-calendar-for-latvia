@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T09:53:27.073Z",
-  "lastUpdated": "2026-12-24T09:53:25.657Z",
+  "generated": "2026-12-25T09:55:58.511Z",
+  "lastUpdated": "2026-12-25T09:55:56.465Z",
   "hasChanges": true,
   "totalGames": 50,
   "games": [
@@ -9,8 +9,6 @@
       "away": "Finland",
       "venue": "WORLD: Friendly International",
       "tournament": "WORLD: Friendly International",
-      "homeScore": 3,
-      "awayScore": 2,
       "startTime": "2025-04-09T16:30:00.000Z",
       "endTime": "2025-04-09T18:30:00.000Z"
     },
